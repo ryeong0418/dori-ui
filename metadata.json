@@ -1,0 +1,6 @@
+{
+  "name": "도리와 함께",
+  "description": "AI 아기 공룡 도리와 함께하는 매일 5분 대화 및 교감 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

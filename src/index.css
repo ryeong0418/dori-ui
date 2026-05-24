@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;800&family=Gaegu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-bg: #FAF6EE;
+  --color-mint-primary: #6FB28F;
+  --color-mint-bg: #E6F2EA;
+  --color-mint-dark: #266A4C;
+  --color-ink-primary: #2B2A26;
+  --color-ink-muted: #645E50;
+  --color-user-bubble: #F2E8D6;
+  --color-border-hairline: #E8E2D6;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-kid: "Gaegu", "Noto Sans KR", sans-serif;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1.5deg); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+@keyframes bounceSubtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 3s ease-in-out infinite;
+}
+
+.animate-bounce-subtle {
+  animation: bounceSubtle 2.5s ease-in-out infinite;
+}
+
+.hairline-border {
+  border: 1px solid #E8E2D6;
+}
+
+/* Custom scrollbar for beautiful layout */
+.custom-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #E8E2D6;
+  border-radius: 9999px;
+}
+
